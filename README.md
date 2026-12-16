@@ -18,7 +18,6 @@ cast, code samples in Python / C++ / Java / HTML / CSS, projects, and links.
 
 - Site by **smallrug2**
 - Rune-hours idea inspired by **lytrawroper-lang's [rune-hours](https://github.com/lytrawroper-lang/rune-hours)** — thank you for the spark
-- Built with **Spark**, a Muse personal agent
 
 ## Security & logs
 
